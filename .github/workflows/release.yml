@@ -55,7 +55,7 @@ jobs:
       with:
         go-version: '1.27'
     - name: prepare impulsar
-      uses: aimotrens/impulsar@eee1efd4e21076133a3d56d8ba755bb15ea2c7ce # main
+      uses: aimotrens/impulsar@ac8b8db5442ef290647636f53ae1b22fecb96ab5 # main
     - name: Build
       env:
         SCRUTZONE_VERSION: ${{ needs.tag-next-version.outputs.version }}
